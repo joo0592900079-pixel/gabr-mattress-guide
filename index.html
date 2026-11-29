@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل المراتب — جبر ستورز</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 12px;
+      font-family: Tahoma, Arial, sans-serif;
+      background: transparent;
+      color: #ffffff;
+    }
+    .gabr-box {
+      background: #2b0c10;
+      border: 1px solid #8b2632;
+      border-radius: 14px;
+      padding: 18px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    h2 { margin: 0 0 12px 0; font-size: 19px; }
+    h3 { margin: 14px 0 8px 0; font-size: 15px; }
+    .gabr-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    button.gabr-btn {
+      background: #1a080a;
+      color: #ffffff;
+      border: 1px solid #5c1d24;
+      border-radius: 8px;
+      padding: 9px 12px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 13px;
+    }
+    button.gabr-btn.active {
+      background: #3b1016;
+      border: 2px solid #ff3344;
+      font-weight: bold;
+    }
+    .gabr-out {
+      margin-top: 16px;
+      background: #1a080a;
+      border: 1px solid #8b2632;
+      border-radius: 10px;
+      padding: 14px;
+      line-height: 1.7;
+      font-size: 13.5px;
+    }
+    .gabr-link {
+      display: inline-block;
+      margin-top: 10px;
+      background: #3b1016;
+      color: #ffffff;
+      border: 1px solid #ff3344;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="gabr-box">
+    <h2>دليل اختيار المرتبة — جبر ستورز</h2>
+
+    <h3>1. المقاس</h3>
+    <div class="gabr-row" id="gabr-size">
+      <button type="button" class="gabr-btn active" data-v="120×200 أو 140×200 سم">فرد بالغ</button>
+      <button type="button" class="gabr-btn" data-v="160×200 سم">فردين (160×200)</button>
+      <button type="button" class="gabr-btn" data-v="180×200 أو 200×200 سم">ملكي / أوسع</button>
+    </div>
+
+    <h3>2. الإحساس (Feel)</h3>
+    <div class="gabr-row" id="gabr-feel">
+      <button type="button" class="gabr-btn" data-v="soft">ناعم ومريح</button>
+      <button type="button" class="gabr-btn active" data-v="balanced">متوازن</button>
+      <button type="button" class="gabr-btn" data-v="firm">مشدود / طبي</button>
+    </div>
+
+    <div class="gabr-out" id="gabr-result"></div>
+  </div>
+
+  <script>
+    const state = { size: '120×200 أو 140×200 سم', feel: 'balanced' };
+
+    const RECOMMENDATIONS = {
+      soft: {
+        label: 'إحساس ناعم ومريح',
+        reason: 'مناسب للي بيفضل ليونة وطبقات راحة ألين',
+        title: 'Englander American Spirit Mattress',
+        url: 'https://gabrstores.myeasyorders.com/products/englander-american-spirit-mattresses-americanspirit'
+      },
+      balanced: {
+        label: 'إحساس متوازن',
+        reason: 'يجمع بين الراحة والدعم للظهر',
+        title: 'Englander American Spirit Mattress',
+        url: 'https://gabrstores.myeasyorders.com/products/englander-american-spirit-mattresses-americanspirit'
+      },
+      firm: {
+        label: 'إحساس مشدود / طبي',
+        reason: 'إسفنج طبي مضغوط كثافة 60 مع ميموري فوم ارتفاع 25 سم لدعم وثبات أعلى',
+        title: 'Habitat Super Rodan Memory Foam Mattress 25cm',
+        url: 'https://app.easy-orders.net/#/products/bc51df8f-0bf6-4fd7-ada9-28a93e412c3f'
+      }
+    };
+
+    function render() {
+      const rec = RECOMMENDATIONS[state.feel];
+      document.getElementById('gabr-result').innerHTML = `
+        <div><strong>المقاس المقترح:</strong> ${state.size}</div>
+        <div><strong>الإحساس:</strong> ${rec.label}</div>
+        <div><strong>سبب الترشيح:</strong> ${rec.reason}</div>
+        <a class="gabr-link" href="${rec.url}" target="_top">عرض ${rec.title} ←</a>
+      `;
+    }
+
+    document.getElementById('gabr-size').addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      document.querySelectorAll('#gabr-size button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.size = btn.dataset.v;
+      render();
+    });
+
+    document.getElementById('gabr-feel').addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      document.querySelectorAll('#gabr-feel button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.feel = btn.dataset.v;
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
