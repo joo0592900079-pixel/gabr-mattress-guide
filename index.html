@@ -50,190 +50,215 @@
   <div class="gabr-box" id="gabr-app">
     <div class="gabr-head">
       <h1 class="gabr-title">دليل اختيار المرتبة — جبر ستورز</h1>
-      <p class="gabr-sub">حدد المقاس، الإحساس، الميزانية، ووضعية النوم والوزن لتظهر المواصفات و4 ترشيحات متنوعة</p>
+      <p class="gabr-sub">حدد المقاس، الإحساس، والميزانية لتظهر المواصفات و4 ترشيحات متدرجة حسب المقاس والطبقات</p>
     </div>
     <h2 class="gabr-q">1. المقاس</h2>
     <div class="gabr-row" data-group="size">
-      <button type="button" class="gabr-btn" data-val="100×195 أو 120×195 سم" data-large="0" data-kid="1"><span class="gabr-bt">فرد واحد / أطفال</span><span class="gabr-bd">100×195 أو 120×195 سم</span></button>
-      <button type="button" class="gabr-btn active" data-val="120×200 أو 140×200 سم" data-large="0" data-kid="0"><span class="gabr-bt">فرد بالغ</span><span class="gabr-bd">120×200 أو 140×200 سم</span></button>
-      <button type="button" class="gabr-btn" data-val="160×200 سم" data-large="1" data-kid="0"><span class="gabr-bt">كبير (160 سم فأكثر)</span><span class="gabr-bd">160×200 سم</span></button>
-      <button type="button" class="gabr-btn" data-val="180×200 أو 200×200 سم" data-large="1" data-kid="0"><span class="gabr-bt">ملكي / حتى 200 سم</span><span class="gabr-bd">180×200 أو 200×200 سم</span></button>
+      <button type="button" class="gabr-btn" data-val="100×195 أو 120×195 سم" data-tier="0"><span class="gabr-bt">صغير / أطفال</span><span class="gabr-bd">100×195 أو 120×195 سم</span></button>
+      <button type="button" class="gabr-btn active" data-val="120×200 أو 140×200 سم" data-tier="1"><span class="gabr-bt">متوسط / فرد بالغ</span><span class="gabr-bd">120×200 أو 140×200 سم</span></button>
+      <button type="button" class="gabr-btn" data-val="160×200 سم" data-tier="2"><span class="gabr-bt">كبير</span><span class="gabr-bd">160×200 سم</span></button>
+      <button type="button" class="gabr-btn" data-val="180×200 أو 200×200 سم" data-tier="3"><span class="gabr-bt">ملكي / حتى 200 سم</span><span class="gabr-bd">180×200 أو 200×200 سم</span></button>
     </div>
     <h2 class="gabr-q">2. الإحساس المطلوب (Feel)</h2>
     <div class="gabr-row" data-group="feel">
       <button type="button" class="gabr-btn" data-val="soft"><span class="gabr-bt">ناعم ومريح</span><span class="gabr-bd">ميموري فوم أو لاتكس للطراوة</span></button>
-      <button type="button" class="gabr-btn active" data-val="balanced"><span class="gabr-bt">متوازن</span><span class="gabr-bd">سوست منفصلة بطبقات قطن/توازن</span></button>
+      <button type="button" class="gabr-btn active" data-val="balanced"><span class="gabr-bt">متوازن</span><span class="gabr-bd">سوست منفصلة وطبقات قطن/توازن</span></button>
       <button type="button" class="gabr-btn" data-val="firm"><span class="gabr-bt">مشدود / طبي</span><span class="gabr-bd">مرتبة طبية بدون سوست</span></button>
     </div>
     <h2 class="gabr-q">3. الميزانية</h2>
     <div class="gabr-row" data-group="budget">
-      <button type="button" class="gabr-btn" data-val="economy"><span class="gabr-bt">ميزانية اقتصادية</span><span class="gabr-bd">أقل الأسعار داخل الشاسيه المناسب</span></button>
-      <button type="button" class="gabr-btn" data-val="mid"><span class="gabr-bt">ميزانية متوسطة</span><span class="gabr-bd">تتدرج من الأقل للأعلى حسب الإحساس</span></button>
-      <button type="button" class="gabr-btn active" data-val="open"><span class="gabr-bt">ميزانية مفتوحة</span><span class="gabr-bd">أعلى طبقات وراحة (لاتكس وميموري)</span></button>
+      <button type="button" class="gabr-btn" data-val="economy"><span class="gabr-bt">ميزانية اقتصادية</span><span class="gabr-bd">تدرج اقتصادي من الأقل للأعلى حسب المقاس</span></button>
+      <button type="button" class="gabr-btn" data-val="mid"><span class="gabr-bt">ميزانية متوسطة</span><span class="gabr-bd">تدرج من الأقل للأعلى بالطبقات والمقاس</span></button>
+      <button type="button" class="gabr-btn active" data-val="open"><span class="gabr-bt">ميزانية مفتوحة</span><span class="gabr-bd">تدرج للطبقات الأعلى (ميموري / لاتكس / بريليانت)</span></button>
     </div>
-    <h2 class="gabr-q">4. وضعية النوم</h2>
+    <h2 class="gabr-q">4. وضعية النوم (للتوضيح)</h2>
     <div class="gabr-row" data-group="position">
-      <button type="button" class="gabr-btn" data-val="side"><span class="gabr-bt">على الجنب</span><span class="gabr-bd">راحة للكتف والحوض</span></button>
-      <button type="button" class="gabr-btn active" data-val="back"><span class="gabr-bt">على الظهر</span><span class="gabr-bd">دعم استقامة الظهر</span></button>
-      <button type="button" class="gabr-btn" data-val="stomach"><span class="gabr-bt">على البطن</span><span class="gabr-bd">ثبات أعلى</span></button>
-      <button type="button" class="gabr-btn" data-val="combo"><span class="gabr-bt">متقلب</span><span class="gabr-bd">عزل حركة واستجابة</span></button>
+      <button type="button" class="gabr-btn" data-val="side"><span class="gabr-bt">على الجنب</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
+      <button type="button" class="gabr-btn active" data-val="back"><span class="gabr-bt">على الظهر</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
+      <button type="button" class="gabr-btn" data-val="stomach"><span class="gabr-bt">على البطن</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
+      <button type="button" class="gabr-btn" data-val="combo"><span class="gabr-bt">متقلب</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
     </div>
-    <h2 class="gabr-q">5. الوزن</h2>
+    <h2 class="gabr-q">5. الوزن (للتوضيح)</h2>
     <div class="gabr-row" data-group="weight">
-      <button type="button" class="gabr-btn" data-val="light"><span class="gabr-bt">وزن خفيف</span><span class="gabr-bd">أقل من 75 كجم</span></button>
-      <button type="button" class="gabr-btn active" data-val="medium"><span class="gabr-bt">وزن متوسط</span><span class="gabr-bd">75 – 100 كجم</span></button>
-      <button type="button" class="gabr-btn" data-val="heavy"><span class="gabr-bt">وزن مرتفع / دعم طبي</span><span class="gabr-bd">فوق 100 كجم</span></button>
+      <button type="button" class="gabr-btn" data-val="light"><span class="gabr-bt">وزن خفيف</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
+      <button type="button" class="gabr-btn active" data-val="medium"><span class="gabr-bt">وزن متوسط</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
+      <button type="button" class="gabr-btn" data-val="heavy"><span class="gabr-bt">وزن مرتفع</span><span class="gabr-bd">إيضاح إرشادي فقط</span></button>
     </div>
     <div class="gabr-out">
       <div class="gabr-grid-out">
-        <div class="gabr-item"><span>المقاس المختار</span><strong id="out-size"></strong></div>
+        <div class="gabr-item"><span>المقاس ودرجته</span><strong id="out-size"></strong></div>
         <div class="gabr-item"><span>قاعدة السوست أو بدونها</span><strong id="out-springs"></strong></div>
-        <div class="gabr-item"><span>الطبقات والدرجة المناسبة</span><strong id="out-layers"></strong></div>
+        <div class="gabr-item"><span>تدرج الطبقات والأسعار</span><strong id="out-layers"></strong></div>
       </div>
-      <div class="gabr-note" id="out-note"></div>
       <div class="gabr-picks" id="out-picks"></div>
     </div>
   </div>
   <script>
     (function () {
       const STORE_BASE = "https://gabrstores.myeasyorders.com/products/";
-      const MATTRESSES = [{"title":"Habitat Super Rodan Memory Foam Mattress 25cm","slug":"habitat-super-rodan-memory-foam-mattress-25cm","brand":"Habitat","price":11185,"budgetTier":"open","springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 25 سم","feel":"firm","positions":["back","side","stomach"],"weights":["medium","heavy","light"],"kidFriendly":true,"priority":76},{"title":"Habitat Rodan Medical Mattress Density 60 (20/25cm)","slug":"habitat-rodan-medical-mattress-density-60","brand":"Habitat","price":5410,"budgetTier":"economy","springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 25/20 سم","feel":"firm","positions":["back","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":62},{"title":"Habitat Rodan Medical Mattress Density 75 (15/20/25cm)","slug":"habitat-rodan-medical-mattress-density-75","brand":"Habitat","price":4905,"budgetTier":"economy","springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 25/15/20 سم","feel":"firm","positions":["back","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":62},{"title":"Habitat Cotton Plus 25cm Mattress","slug":"habitat-cotton-plus-25cm-mattress","brand":"Habitat","price":5255,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 25 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":72},{"title":"Habitat Breeze Latex 28cm Mattress","slug":"habitat-breeze-latex-28cm-mattress","brand":"Habitat","price":11120,"budgetTier":"open","springType":"pocket","hasLatex":true,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ارتفاع 28 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":82},{"title":"Habitat Heaven Memory Foam 28cm Mattress","slug":"habitat-heaven-memory-foam-28cm-mattress","brand":"Habitat","price":8640,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":78},{"title":"Habitat Body Rest 27cm Mattress","slug":"habitat-body-rest-27cm-mattress","brand":"Habitat","price":5615,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 27 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":63},{"title":"Habitat Cotton 25cm Mattress","slug":"habitat-cotton-25cm-mattress","brand":"Habitat","price":4330,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن + ارتفاع 25 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":72},{"title":"Habitat Gold 23cm Mattress","slug":"habitat-gold-23cm-mattress","brand":"Habitat","price":3700,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 23 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":61},{"title":"Habitat Silver 20cm Mattress","slug":"habitat-silver-20cm-mattress","brand":"Habitat","price":3525,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 20 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":true,"priority":60},{"title":"Wonderland Imperial Pocket Memory 28cm Mattress","slug":"wonderland-imperial-pocket-memory-28cm-mattress","brand":"Wonderland","price":6685,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium"],"kidFriendly":false,"priority":78},{"title":"Wonderland Diamond Pocket Memory 26cm Mattress","slug":"wonderland-diamond-pocket-memory-26cm-mattress","brand":"Wonderland","price":6125,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 26 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":77},{"title":"Wonderland Comfy Medical Memory 25cm Mattress","slug":"wonderland-comfy-medical-memory-25cm-mattress","brand":"Wonderland","price":6150,"budgetTier":"open","springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 25 سم","feel":"firm","positions":["back","side","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":76},{"title":"Wonderland Luxury Pocket Cotton 25cm Mattress","slug":"wonderland-luxury-pocket-cotton-25cm-mattress","brand":"Wonderland","price":4610,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 25 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":72},{"title":"Wonderland Oro Pocket 22cm Mattress","slug":"wonderland-oro-pocket-22cm-mattress","brand":"Wonderland","price":4145,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 22 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":71},{"title":"Wonderland Riviera 22cm Mattress","slug":"wonderland-riviera-22cm-mattress","brand":"Wonderland","price":2990,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 22 سم","feel":"balanced","positions":["back","combo"],"weights":["medium"],"kidFriendly":false,"priority":61},{"title":"Wonderland Heaven 26cm Mattress","slug":"wonderland-heaven-26cm-mattress","brand":"Wonderland","price":3335,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 26 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":63},{"title":"Taki Mario Memory Foam Mattress (25 cm)","slug":"taki-mario-memory-foam-mattress-25","brand":"Taki","price":11715,"budgetTier":"open","springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 25 سم","feel":"firm","positions":["back","side","combo","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":76},{"title":"Taki Retro 21 Mattress","slug":"taki-retro-21-mattress","brand":"Taki","price":4245,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 21 سم","feel":"firm","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":true,"priority":60},{"title":"Taki Memory 28 Mattress","slug":"taki-memory-28-mattress","brand":"Taki","price":10070,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":78},{"title":"Taki Sue 28 Mattress","slug":"taki-sue-28-mattress","brand":"Taki","price":7565,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 28 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":64},{"title":"Janssen Extra Gold Mattress","slug":"janssen-extra-gold-mattress","brand":"Janssen","price":3630,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن + ارتفاع 24 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":72},{"title":"Janssen Almany Cotton Mattress","slug":"janssen-almany-cotton-mattress","brand":"Janssen","price":4055,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن + ارتفاع 25 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":72},{"title":"Janssen Pedic 25cm Mattress","slug":"janssen-pedic-25cm-mattress","brand":"Janssen","price":11455,"budgetTier":"open","springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 25 سم","feel":"firm","positions":["back","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":62},{"title":"Janssen Pocket Cotton 27cm Mattress","slug":"janssen-pocket-cotton-27cm-mattress","brand":"Janssen","price":6015,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 27 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":73},{"title":"Janssen Scandi Mattress","slug":"janssen-scandi-mattress","brand":"Janssen","price":5795,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 25 سم","feel":"firm","positions":["back","combo","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":62},{"title":"Janssen Plumas Mattress","slug":"janssen-plumas-mattress","brand":"Janssen","price":4690,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 20 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":60},{"title":"Janssen Medi Pedic Mattress","slug":"janssen-medi-pedic-mattress","brand":"Janssen","price":7760,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":78},{"title":"Englander City Mattress","slug":"englander-city-mattresses","brand":"Englander","price":4450,"budgetTier":"economy","springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 15/20/25 سم","feel":"firm","positions":["back","stomach"],"weights":["medium","heavy"],"kidFriendly":false,"priority":62},{"title":"Englander Classic Mattress","slug":"englander-classic-mattresses","brand":"Englander","price":3784,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 24 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":62},{"title":"Englander Caress Mattress","slug":"englander-caress-mattresses","brand":"Englander","price":4989,"budgetTier":"economy","springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 27 سم","feel":"balanced","positions":["back","stomach"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":63},{"title":"Englander Honeymoon Mattress","slug":"englander-honeymoon-honey-moon-mattresses","brand":"Englander","price":13800,"budgetTier":"open","springType":"pocket","hasLatex":true,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ارتفاع 27 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":81},{"title":"Englander Marvy Mattress","slug":"englander-marvy-mattresses","brand":"Englander","price":5675,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 20 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy","light"],"kidFriendly":false,"priority":60},{"title":"Englander Victoria Mattress","slug":"englander-victoria-mattresses","brand":"Englander","price":6540,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 25 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":62},{"title":"Englander Dreams Mattress","slug":"englander-dreams-mattresses","brand":"Englander","price":7380,"budgetTier":"mid","springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 26 سم","feel":"balanced","positions":["back","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":73},{"title":"Englander Visco Pedic Mattress","slug":"viscopedic-englander-visco-pedic-mattresses","brand":"Englander","price":9400,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 27 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium"],"kidFriendly":false,"priority":77},{"title":"Englander American Spirit mattress","slug":"englander-american-spirit-mattresses-americanspirit","brand":"Englander","price":10935,"budgetTier":"open","springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 34 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":true,"priority":81},{"title":"Englander Brilliant Mattress","slug":"englander-brilliant-mattresses","brand":"Englander","price":17960,"budgetTier":"open","springType":"pocket","hasLatex":true,"hasMemory":true,"hasCotton":false,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ميموري فوم + ارتفاع 38 سم","feel":"soft","positions":["back","side","combo"],"weights":["medium","heavy"],"kidFriendly":false,"priority":87}];
-      const state = { size: "120×200 أو 140×200 سم", isLarge: false, isKid: false, feel: "balanced", budget: "open", position: "back", weight: "medium" };
+      const MATTRESSES = [{"title":"Englander Lady Mattress","slug":"englander-lady-mattress","brand":"Englander","price":4530,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن","feel":"balanced","priority":72},{"title":"Englander Caress Mattress","slug":"englander-caress-mattresses","brand":"Englander","price":4989,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 27 سم","feel":"balanced","priority":66},{"title":"Englander Classic Mattress","slug":"englander-classic-mattresses","brand":"Englander","price":3784,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 24 سم","feel":"balanced","priority":62},{"title":"Janssen Almany Cotton Mattress","slug":"janssen-almany-cotton-mattress","brand":"Janssen","price":4055,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن + ارتفاع 25 سم","feel":"balanced","priority":72},{"title":"Janssen Extra Gold Mattress","slug":"janssen-extra-gold-mattress","brand":"Janssen","price":3630,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن + ارتفاع 24 سم","feel":"balanced","priority":71},{"title":"Habitat Cotton 25cm Mattress","slug":"habitat-cotton-25cm-mattress","brand":"Habitat","price":4330,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست متصلة (Bonnell Springs) + قطن + ارتفاع 25 سم","feel":"balanced","priority":72},{"title":"Habitat Gold 23cm Mattress","slug":"habitat-gold-23cm-mattress","brand":"Habitat","price":3700,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 23 سم","feel":"balanced","priority":61},{"title":"Habitat Silver 20cm Mattress","slug":"habitat-silver-20cm-mattress","brand":"Habitat","price":3525,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 20 سم","feel":"balanced","priority":60},{"title":"Taki Retro 21 Mattress","slug":"taki-retro-21-mattress","brand":"Taki","price":4245,"springType":"bonnell","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست متصلة (Bonnell Springs) + ارتفاع 21 سم","feel":"firm","priority":60},{"title":"Wonderland Riviera 22cm Mattress","slug":"wonderland-riviera-22cm-mattress","brand":"Wonderland","price":2990,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 22 سم","feel":"balanced","priority":61},{"title":"Wonderland Heaven 26cm Mattress","slug":"wonderland-heaven-26cm-mattress","brand":"Wonderland","price":3335,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 26 سم","feel":"balanced","priority":63},{"title":"Janssen Plumas Mattress","slug":"janssen-plumas-mattress","brand":"Janssen","price":4690,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 20 سم","feel":"balanced","priority":60},{"title":"Englander Marvy Mattress","slug":"englander-marvy-mattresses","brand":"Englander","price":5675,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 20 سم","feel":"balanced","priority":60},{"title":"Habitat Body Rest 27cm Mattress","slug":"habitat-body-rest-27cm-mattress","brand":"Habitat","price":5615,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 27 سم","feel":"balanced","priority":63},{"title":"Janssen Scandi Mattress","slug":"janssen-scandi-mattress","brand":"Janssen","price":5795,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 25 سم","feel":"firm","priority":62},{"title":"Taki Sue 28 Mattress","slug":"taki-sue-28-mattress","brand":"Taki","price":7565,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 28 سم","feel":"balanced","priority":64},{"title":"Englander Victoria Mattress","slug":"englander-victoria-mattresses","brand":"Englander","price":6540,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"سوست منفصلة (Pocket Springs) + ارتفاع 25 سم","feel":"balanced","priority":62},{"title":"Wonderland Oro Pocket 22cm Mattress","slug":"wonderland-oro-pocket-22cm-mattress","brand":"Wonderland","price":4145,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 22 سم","feel":"balanced","priority":71},{"title":"Wonderland Luxury Pocket Cotton 25cm Mattress","slug":"wonderland-luxury-pocket-cotton-25cm-mattress","brand":"Wonderland","price":4610,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 25 سم","feel":"balanced","priority":72},{"title":"Habitat Cotton Plus 25cm Mattress","slug":"habitat-cotton-plus-25cm-mattress","brand":"Habitat","price":5255,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 25 سم","feel":"balanced","priority":72},{"title":"Janssen Pocket Cotton 27cm Mattress","slug":"janssen-pocket-cotton-27cm-mattress","brand":"Janssen","price":6015,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 27 سم","feel":"balanced","priority":73},{"title":"Janssen Pocket Cotton 30cm Mattress","slug":"janssen-pocket-cotton-30cm-mattress","brand":"Janssen","price":6605,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 30 سم","feel":"balanced","priority":74},{"title":"Englander Dreams Mattress","slug":"englander-dreams-mattresses","brand":"Englander","price":7380,"springType":"pocket","hasLatex":false,"hasMemory":false,"hasCotton":true,"layerRank":1,"coreLabel":"سوست منفصلة (Pocket Springs) + قطن + ارتفاع 26 سم","feel":"balanced","priority":73},{"title":"Wonderland Diamond Pocket Memory 26cm Mattress","slug":"wonderland-diamond-pocket-memory-26cm-mattress","brand":"Wonderland","price":6125,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 26 سم","feel":"soft","priority":77},{"title":"Wonderland Imperial Pocket Memory 28cm Mattress","slug":"wonderland-imperial-pocket-memory-28cm-mattress","brand":"Wonderland","price":6685,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","priority":78},{"title":"Janssen Medi Pedic Mattress","slug":"janssen-medi-pedic-mattress","brand":"Janssen","price":7760,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","priority":78},{"title":"Habitat Heaven Memory Foam 28cm Mattress","slug":"habitat-heaven-memory-foam-28cm-mattress","brand":"Habitat","price":8640,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","priority":78},{"title":"Englander Visco Pedic Mattress","slug":"viscopedic-englander-visco-pedic-mattresses","brand":"Englander","price":9400,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 27 سم","feel":"soft","priority":77},{"title":"Taki Memory 28 Mattress","slug":"taki-memory-28-mattress","brand":"Taki","price":10070,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 28 سم","feel":"soft","priority":78},{"title":"Englander American Spirit mattress","slug":"englander-american-spirit-mattresses-americanspirit","brand":"Englander","price":10935,"springType":"pocket","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"سوست منفصلة (Pocket Springs) + ميموري فوم + ارتفاع 34 سم","feel":"soft","priority":81},{"title":"Janssen Joury Latex 27cm Mattress","slug":"janssen-joury-latex-27cm-mattress","brand":"Janssen","price":9705,"springType":"pocket","hasLatex":true,"hasMemory":false,"hasCotton":false,"layerRank":3,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ارتفاع 27 سم","feel":"soft","priority":81},{"title":"Habitat Breeze Latex 28cm Mattress","slug":"habitat-breeze-latex-28cm-mattress","brand":"Habitat","price":11120,"springType":"pocket","hasLatex":true,"hasMemory":false,"hasCotton":false,"layerRank":3,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ارتفاع 28 سم","feel":"soft","priority":82},{"title":"Englander Honeymoon Mattress","slug":"englander-honeymoon-honey-moon-mattresses","brand":"Englander","price":13800,"springType":"pocket","hasLatex":true,"hasMemory":false,"hasCotton":false,"layerRank":3,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ارتفاع 27 سم","feel":"soft","priority":81},{"title":"Englander Brilliant Mattress","slug":"englander-brilliant-mattresses","brand":"Englander","price":17960,"springType":"pocket","hasLatex":true,"hasMemory":true,"hasCotton":false,"layerRank":4,"coreLabel":"سوست منفصلة (Pocket Springs) + لاتكس + ميموري فوم + ارتفاع 38 سم","feel":"soft","priority":87},{"title":"Englander City Mattress","slug":"englander-city-mattresses","brand":"Englander","price":4450,"springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 15/20/25 سم","feel":"firm","priority":62},{"title":"Habitat Rodan Medical Mattress Density 75 (15/20/25cm)","slug":"habitat-rodan-medical-mattress-density-75","brand":"Habitat","price":4905,"springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 25/15/20 سم","feel":"firm","priority":62},{"title":"Habitat Rodan Medical Mattress Density 60 (20/25cm)","slug":"habitat-rodan-medical-mattress-density-60","brand":"Habitat","price":5410,"springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 25/20 سم","feel":"firm","priority":62},{"title":"Wonderland Comfy Medical Memory 25cm Mattress","slug":"wonderland-comfy-medical-memory-25cm-mattress","brand":"Wonderland","price":6150,"springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 25 سم","feel":"firm","priority":76},{"title":"Janssen Royalty Memory Foam 35cm Mattress","slug":"janssen-royalty-memory-foam-35cm-mattress","brand":"Janssen","price":9415,"springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 35 سم","feel":"firm","priority":77},{"title":"Habitat Super Rodan Memory Foam Mattress 25cm","slug":"habitat-super-rodan-memory-foam-mattress-25cm","brand":"Habitat","price":11185,"springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 25 سم","feel":"firm","priority":76},{"title":"Taki Mario Memory Foam Mattress (25 cm)","slug":"taki-mario-memory-foam-mattress-25","brand":"Taki","price":11715,"springType":"no_springs","hasLatex":false,"hasMemory":true,"hasCotton":false,"layerRank":2,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ميموري فوم + ارتفاع 25 سم","feel":"firm","priority":76},{"title":"Janssen Pedic 25cm Mattress","slug":"janssen-pedic-25cm-mattress","brand":"Janssen","price":11455,"springType":"no_springs","hasLatex":false,"hasMemory":false,"hasCotton":false,"layerRank":0,"coreLabel":"بدون سوست (إسفنج طبي مضغوط / ريبوند) + ارتفاع 25 سم","feel":"firm","priority":62}];
+      const state = { size: "120×200 أو 140×200 سم", sizeTier: 1, feel: "balanced", budget: "open", position: "back", weight: "medium" };
+      function isLargeSize() { return state.sizeTier >= 2; }
       function getRuleSummary() {
-        const { isLarge, feel, budget, position, weight } = state;
-        let springsText = "", layersText = "", noteText = "", targetSpring = "pocket";
+        const { sizeTier, feel, budget } = state;
+        const large = isLargeSize();
+        let springsText = "", layersText = "", targetSpring = "pocket";
         if (feel === "firm") {
           targetSpring = "no_springs";
-          springsText = budget === "economy" ? "بدون سوست (مرتبة طبية) — أقل الأسعار في الطبية" : "بدون سوست (مرتبة طبية) — بلاش سوست منفصلة للشعور الناشف";
-          layersText = budget === "economy" ? "إسفنج طبي مضغوط / ريبوند بأقل تكلفة اقتصادية" : "إسفنج طبي مضغوط / ريبوند لثبات ودعم الظهر";
-          if (position === "side" && weight === "light") noteText = "تنبيه: الشعور الناشف جداً مع النوم على الجنب ووزن خفيف قد يكون قاسياً على الكتف؛ يُفضّل تجربة مريحة متوازنة.";
-        } else if (feel === "soft" && isLarge && budget === "economy") {
-          targetSpring = "bonnell";
-          springsText = "سوست متصلة (أعلى قليلاً من الأرخص لتناسب المقاس الكبير والإحساس الناعم)";
-          layersText = "تدرج في السوست المتصلة وطبقاتها عبر البراندات لتوفير نعومة أفضل من أرخص موديل";
+          springsText = budget === "economy" ? "بدون سوست (مرتبة طبية) — أقل الأسعار في الطبية" : "بدون سوست (مرتبة طبية) — ثبات ودعم للظهر";
+          layersText = budget === "economy" ? "تدرج في الطبية الاقتصادية من الأقل للأعلى حسب المقاس" : "تدرج في الطبية من العادي للقطن/الميموري حسب الميزانية والمقاس";
         } else if (budget === "economy") {
           targetSpring = "bonnell";
-          springsText = "سوست متصلة (أقل الأسعار ومناسبة للميزانية الاقتصادية)";
-          layersText = "طبقات اقتصادية عملية بأقل سعر في الشاسيه المناسب";
+          if (large) {
+            springsText = "سوست متصلة (خيارات مناسبة للمقاسات الكبيرة 160–200 سم مثل كارس وليدي والقطن المتصلة)";
+            layersText = "تدرج سعري من الأقل للأعلى داخل السوست المتصلة وطبقات القطن للمقاسات الكبيرة";
+          } else if (feel === "soft") {
+            springsText = "سوست متصلة مع تدرج بسيط نحو الطراوة حسب المقاس";
+            layersText = "تدرج من الأقل للأعلى في الموديلات الاقتصادية حسب حجم المقاس";
+          } else {
+            springsText = "سوست متصلة (أقل الأسعار الاقتصادية)";
+            layersText = "تدرج من الأقل للأعلى حسب المقاس وطبقات القطن";
+          }
         } else if (budget === "mid") {
           targetSpring = "pocket";
-          springsText = isLarge ? "سوست منفصلة (أساسية للمقاسات الكبيرة 160–200 سم)" : "سوست منفصلة بتدرج سعري وطبقات متوسطة";
+          springsText = "سوست منفصلة بتدرج سعري من الأقل للأعلى حسب المقاس";
           if (feel === "soft") {
-            layersText = "تدرج من الأقل للأعلى في المراتب الناعمة/المنفصلة قبل أعلى فئات الميموري واللاتكس";
+            layersText = "تدرج من الميموري فوم الأقل سعراً نحو الأعلى حسب كبر المقاس";
           } else {
-            layersText = "تدرج من الأقل للأعلى في السوست المنفصلة وطبقات القطن/الدعم حسب الإحساس المختار";
+            layersText = "تدرج في السوست المنفصلة وطبقات القطن من الأقل للأعلى حسب المقاس";
           }
         } else {
           targetSpring = "pocket";
-          springsText = isLarge ? "سوست منفصلة (أساسية للمقاسات الكبيرة 160–200 سم)" : "سوست منفصلة مع طبقات راحة أعلى";
-          if (position === "combo") {
-            layersText = "أولوية اللاتكس مع سوست منفصلة لتقليل الحرارة والمرونة مع تقلب الحركة";
-          } else if (feel === "soft") {
-            layersText = "لاتكس للطراوة العالية مع برودة/مرونة أو ميموري فوم لطراوة بسعر أقل من اللاتكس";
-            if (weight === "heavy" || position === "stomach") noteText = "تنبيه: الطراوة الزائدة مع وزن مرتفع أو نوم على البطن قد تقلل دعم أسفل الظهر؛ يُراعى التوازن في الدعم.";
+          springsText = large ? "سوست منفصلة بمقاس كبير/ملكي مع أعلى طبقات الراحة" : "سوست منفصلة بمقاس صغير/متوسط مع ميموري فوم ولاتكس متدرج";
+          if (feel === "soft") {
+            layersText = large ? "تدرج للطبقات الأعلى واللاتكس والميموري (مثل بريليانت وهاني مون وبريز)" : "تدرج في الميموري واللاتكس حسب المقاس (مثل فيسكو بيدك وميدي بيدك وإمبريال)";
           } else {
-            layersText = "سوست منفصلة مع ميموري فوم أو لاتكس أو قطن لدعم متوازن وراحة";
+            layersText = "تدرج من طبقات القطن للسوست المنفصلة وطبقات الراحة الأعلى حسب المقاس";
           }
         }
-        return { springsText, layersText, noteText, targetSpring };
+        const tierNames = ["صغير (100/120×195)", "متوسط (120/140×200)", "كبير (160×200)", "ملكي (180/200×200)"];
+        return { sizeLabel: state.size + " — درجة المقاس " + (state.sizeTier + 1) + "/4 (" + tierNames[state.sizeTier] + ")", springsText, layersText, targetSpring };
+      }
+      function desiredLayerForContext() {
+        const { sizeTier, feel, budget } = state;
+        if (feel === "firm") {
+          if (budget === "economy") return 0;
+          if (budget === "mid") return sizeTier >= 2 ? 1 : 0;
+          return sizeTier >= 2 ? 2 : 1;
+        }
+        if (budget === "economy") {
+          if (sizeTier >= 2) return 1;
+          return feel === "soft" ? 1 : 0;
+        }
+        if (budget === "mid") {
+          if (feel === "soft") return 2;
+          return 1;
+        }
+        if (feel === "soft") {
+          if (sizeTier === 0) return 2;
+          if (sizeTier === 1) return 2.5;
+          if (sizeTier === 2) return 3.5;
+          return 4;
+        }
+        if (feel === "balanced") {
+          return sizeTier >= 2 ? 2 : 1;
+        }
+        return sizeTier >= 2 ? 3 : 2;
+      }
+      function targetPriceForContext() {
+        const { sizeTier, feel, budget } = state;
+        if (budget === "economy") {
+          if (feel === "firm") return 4400 + sizeTier * 550;
+          if (sizeTier >= 2) return 4200 + sizeTier * 450;
+          return 3500 + sizeTier * 400;
+        }
+        if (budget === "mid") {
+          const base = feel === "soft" ? 6100 : 4600;
+          return base + sizeTier * 950;
+        }
+        if (feel === "soft") {
+          const scales = [7200, 8800, 12500, 16500];
+          return scales[sizeTier] || 10000;
+        }
+        const scales = [6200, 7400, 9800, 12500];
+        return scales[sizeTier] || 8000;
       }
       function buildReason(m) {
         const reasons = [];
+        const large = isLargeSize();
         if (state.feel === "firm" && state.budget === "economy") {
-          reasons.push("تم ترشيحها كأقل سعر ضمن المراتب الطبية المناسبة للشعور الناشف في الميزانية الاقتصادية");
-        } else if (state.feel === "soft" && state.isLarge && state.budget === "economy") {
-          reasons.push("تم ترشيحها لأنها تعلي قليلاً عن أرخص خيار اقتصادي وتناسب المقاس الكبير والإحساس الناعم بسوست متصلة متنوعة عبر البراندات");
+          reasons.push("مرتبة طبية بدون سوست من الفئة الاقتصادية المتدرجة حسب المقاس");
+        } else if (state.budget === "economy" && large) {
+          reasons.push("مناسبة للمقاس الكبير (160–200 سم) ضمن السوست المتصلة وطبقات القطن/الدعم بتدرج سعري مناسب");
         } else if (state.budget === "economy") {
-          reasons.push(m.springType === "bonnell" ? "تم اختيارها لتقديم أقل سعر عملي ضمن السوست المتصلة في الميزانية الاقتصادية" : "تم اختيارها كخيار اقتصادي مناسب بسعر أقل ضمن الفئة المتاحة");
+          reasons.push("تدرج اقتصادي عملي من الأقل للأعلى حسب المقاس");
         } else if (state.budget === "mid") {
           if (state.feel === "soft") {
-            reasons.push("تم اختيارها ضمن التدرج المتوسط للإحساس الناعم لتوازن بين السعر والطراوة قبل أعلى الفئات المفتوحة");
+            reasons.push("تدرج متوسط في الميموري فوم من الأقل للأعلى حسب كبر المقاس");
           } else {
-            reasons.push("تم اختيارها ضمن التدرج المتوسط من الأقل للأعلى بناءً على الإحساس المختار وطبقات الدعم");
+            reasons.push("تدرج متوسط من الأقل للأعلى يراعي المقاس وطبقات القطن/السوست المنفصلة");
           }
         } else {
-          if (state.position === "combo" && m.hasLatex) {
-            reasons.push("تم اختيارها لاحتوائها على لاتكس مناسب للمتقلب أثناء النوم لتقليل الإحساس بالحرارة وتوفير مرونة واستجابة");
-          } else if (m.springType === "pocket" && (m.hasMemory || m.hasLatex)) {
-            reasons.push("تم اختيارها لدمج السوست المنفصلة مع ميموري فوم أو لاتكس ضمن الميزانية المفتوحة");
-          } else if (m.springType === "pocket") {
-            reasons.push("تم اختيارها لقاعدة السوست المنفصلة وعزل الحركة والدعم المريح");
+          if (state.feel === "soft") {
+            if (large) {
+              reasons.push("ترشيح متدرج للمقاس الكبير/الملكي في الميزانية المفتوحة بطبقات لاتكس وميموري أعلى (مثل بريليانت وهاني مون)");
+            } else {
+              reasons.push("ترشيح متدرج للمقاس الأصغر/المتوسط في الميزانية المفتوحة بطبقات ميموري ولاتكس مناسبة (مثل فيسكو بيدك وميدي بيدك وإمبريال)");
+            }
+          } else {
+            reasons.push("تدرج في السوست المنفصلة وطبقاتها حسب درجة المقاس والميزانية المفتوحة");
           }
         }
-        if (state.feel === "soft") {
-          if (m.hasLatex && !(state.budget === "open" && state.position === "combo")) reasons.push("تحتوي على لاتكس لطراوة عالية وإحساس برودة/مرونة");
-          else if (m.hasMemory) reasons.push("تحتوي على ميموري فوم لطراوة مريحة بسعر أقل من اللاتكس");
-          else if (m.hasCotton) reasons.push("تحتوي على قطن لراحة وتوازن");
-        } else if (state.feel === "balanced" && m.hasCotton) {
-          reasons.push("مزودة بطبقات قطن لدعم متوازن وراحة");
-        } else if (state.feel === "firm" && m.springType === "no_springs" && state.budget !== "economy") {
-          reasons.push("مرتبة طبية بدون سوست تناسب الشعور الناشف ودعم الظهر");
-        }
-        if (state.isLarge && m.springType === "pocket" && !(state.feel === "soft" && state.budget === "economy")) reasons.push("مناسبة للمقاسات الكبيرة (160–200 سم)");
-        const posMap = { side: "مناسبة للنوم على الجنب", back: "مناسبة للنوم على الظهر", stomach: "تناسب النوم على البطن", combo: "مناسبة للمتقلب أثناء النوم" };
-        if (m.positions.includes(state.position) && !(state.budget === "open" && state.position === "combo" && m.hasLatex)) reasons.push(posMap[state.position]);
+        if (m.hasLatex && m.hasMemory) reasons.push("تجمع بين اللاتكس والميموري فوم");
+        else if (m.hasLatex) reasons.push("تحتوي على لاتكس");
+        else if (m.hasMemory) reasons.push("تحتوي على ميموري فوم");
+        else if (m.hasCotton) reasons.push("مزودة بطبقات قطن");
         return reasons.join(" — ");
       }
       function scoreItem(m, targetSpring) {
         let s = 0;
-        const isSoftLargeEcon = (state.feel === "soft" && state.isLarge && state.budget === "economy");
+        const large = isLargeSize();
+        const tPrice = targetPriceForContext();
+        const dLayer = desiredLayerForContext();
+        const priceDiffK = Math.abs(m.price - tPrice) / 1000;
         if (state.feel === "firm") {
-          s += (m.springType === "no_springs") ? 55 : -25;
-          if (state.budget === "economy") s += Math.max(0, 30 - Math.floor(m.price / 1000));
-          else if (state.budget === "mid") s += Math.max(0, 22 - Math.abs(Math.floor(m.price / 1000) - 6));
-          else s += Math.floor(m.price / 1000);
-        } else if (isSoftLargeEcon) {
-          if (m.springType === "bonnell") s += 50;
-          if (m.hasCotton || m.feel === "soft") s += 18;
-          const priceK = Math.floor(m.price / 1000);
-          if (priceK >= 4 && priceK <= 6) s += 24;
-          else if (priceK > 6) s += 12;
-          else s += 4;
+          s += (m.springType === "no_springs") ? 60 : -30;
         } else if (state.budget === "economy") {
-          if (m.springType === "bonnell") s += 45;
-          if (m.budgetTier === "economy") s += 20;
-          s += Math.max(0, 28 - Math.floor(m.price / 1000));
+          s += (m.springType === "bonnell") ? 55 : -15;
+          if (large && m.hasCotton) s += 16;
+          if (large && /caress|lady|almany/i.test(m.slug)) s += 22;
         } else if (state.budget === "mid") {
-          if (m.springType === "pocket") s += 35;
-          const priceK = Math.floor(m.price / 1000);
+          s += (m.springType === "pocket") ? 45 : -20;
           if (state.feel === "soft") {
-            if (m.hasMemory) s += 25;
-            if (m.hasLatex) s += 15;
-            s += Math.max(0, 22 - Math.abs(priceK - 7));
+            if (m.hasMemory) s += 24;
+            if (m.hasCotton) s -= 6;
           } else {
-            if (!m.hasLatex && !m.hasMemory) s += 22;
-            if (m.hasCotton) s += 15;
-            s += Math.max(0, 22 - Math.abs(priceK - 6));
+            if (m.hasCotton) s += 24;
           }
         } else {
-          if (m.springType === "pocket") s += 30;
-          if (state.position === "combo" && m.hasLatex) s += 45;
-          if (m.hasLatex) s += 30;
-          if (m.hasMemory) s += 25;
+          s += (m.springType === "pocket") ? 35 : -10;
+          if (state.feel === "soft") {
+            if (m.hasLatex || m.hasMemory) s += 26;
+            if (state.sizeTier <= 1 && /viscopedic|medi-pedic|imperial|diamond/i.test(m.slug)) s += 24;
+            if (large && /brilliant|honeymoon|breeze/i.test(m.slug)) s += 24;
+          } else if (state.feel === "balanced") {
+            if (m.hasCotton) s += 18;
+          }
         }
-        if (m.feel === state.feel) s += 25; else if (m.feel === "balanced") s += 10;
-        if (state.isLarge && m.springType === "pocket") s += 20;
-        if (m.positions.includes(state.position)) s += 10;
-        if (m.weights.includes(state.weight)) s += 10;
-        if (state.isKid && m.kidFriendly) s += 10;
+        if (m.feel === state.feel) s += 22; else if (m.feel === "balanced") s += 8;
+        s -= Math.abs(m.layerRank - dLayer) * 7;
+        s -= priceDiffK * 3.5;
         return s;
       }
       function selectDiverseFour(targetSpring) {
-        const isSoftLargeEcon = (state.feel === "soft" && state.isLarge && state.budget === "economy");
         const sorted = MATTRESSES.map(m => ({ m, score: scoreItem(m, targetSpring) })).sort((a, b) => {
-          if (state.feel === "firm" && state.budget === "economy") {
+          if (state.budget === "economy" || state.budget === "mid") {
             return (b.score - a.score) || (a.m.price - b.m.price) || (b.m.priority - a.m.priority);
           }
-          if (isSoftLargeEcon) {
-            return (b.score - a.score) || (b.m.price - a.m.price) || (b.m.priority - a.m.priority);
+          if (isLargeSize() && state.feel === "soft" && state.budget === "open") {
+            return (b.score - a.score) || (a.m.price - b.m.price);
           }
-          if (state.budget === "economy") {
-            return (b.score - a.score) || (a.m.price - b.m.price) || (b.m.priority - a.m.priority);
-          }
-          if (state.budget === "mid") {
-            return (b.score - a.score) || (a.m.price - b.m.price) || (b.m.priority - a.m.priority);
-          }
-          return (b.score - a.score) || (b.m.priority - a.m.priority);
+          return (b.score - a.score) || (a.m.price - b.m.price) || (b.m.priority - a.m.priority);
         });
         const picked = [], usedBrands = new Set();
         for (const entry of sorted) { if (picked.length >= 4) break; if (!usedBrands.has(entry.m.brand)) { usedBrands.add(entry.m.brand); picked.push(entry); } }
@@ -242,12 +267,9 @@
       }
       function render() {
         const info = getRuleSummary();
-        document.getElementById("out-size").textContent = state.size;
+        document.getElementById("out-size").textContent = info.sizeLabel;
         document.getElementById("out-springs").textContent = info.springsText;
         document.getElementById("out-layers").textContent = info.layersText;
-        const noteEl = document.getElementById("out-note");
-        noteEl.textContent = info.noteText || "";
-        noteEl.style.display = info.noteText ? "block" : "none";
         const top4 = selectDiverseFour(info.targetSpring);
         document.getElementById("out-picks").innerHTML = top4.map((entry, idx) => {
           const m = entry.m, isTop = idx === 0, reasonText = buildReason(m);
@@ -261,14 +283,14 @@
         row.querySelectorAll("button.gabr-btn").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         state[group] = btn.getAttribute("data-val");
-        if (group === "size") { state.isLarge = btn.getAttribute("data-large") === "1"; state.isKid = btn.getAttribute("data-kid") === "1"; }
+        if (group === "size") { state.sizeTier = parseInt(btn.getAttribute("data-tier") || "1", 10); }
         render();
       });
       let lastH = 0;
       function sendHeight() {
         const box = document.getElementById("gabr-app");
         if (!box) return;
-        const h = Math.ceil(box.getBoundingClientRect().height + 24);
+        const h = Math.ceil(box.getBoundingClientRect().height + 20);
         if (Math.abs(h - lastH) < 2) return;
         lastH = h;
         window.parent.postMessage({ gabrGuideHeight: h }, "*");
