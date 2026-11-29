@@ -200,6 +200,7 @@
           const m = entry.m, isTop = idx === 0, reasonText = buildReason(m);
           return `<div class="gabr-rec-card ${isTop ? "top" : ""}"><div><span class="gabr-badge">${isTop ? "الترشيح الأول" : "ترشيح بديل (" + m.brand + ")"}</span><div class="gabr-rec-title">${m.title}</div><div><strong>المواصفات:</strong> ${m.coreLabel}</div><div class="gabr-rec-reason"><strong>لماذا تم اختيارها:</strong> ${reasonText}</div></div><a class="gabr-link" href="${STORE_BASE + m.slug}" target="_top">تصفح المرتبة ←</a></div>`;
         }).join("");
+        if (typeof sendHeight === "function") sendHeight();
       }
       document.getElementById("gabr-app").addEventListener("click", function (e) {
         const btn = e.target.closest("button.gabr-btn"); if (!btn) return;
@@ -210,6 +211,23 @@
         if (group === "size") { state.isLarge = btn.getAttribute("data-large") === "1"; state.isKid = btn.getAttribute("data-kid") === "1"; }
         render();
       });
+      let lastH = 0;
+      function sendHeight() {
+        const box = document.getElementById("gabr-app");
+        if (!box) return;
+        const h = Math.ceil(box.getBoundingClientRect().height + 24);
+        if (Math.abs(h - lastH) < 2) return;
+        lastH = h;
+        window.parent.postMessage({ gabrGuideHeight: h }, "*");
+      }
+      if (typeof ResizeObserver !== "undefined") {
+        const ro = new ResizeObserver(sendHeight);
+        const target = document.getElementById("gabr-app");
+        if (target) ro.observe(target);
+      }
+      window.addEventListener("load", sendHeight);
+      setTimeout(sendHeight, 120);
+      setTimeout(sendHeight, 500);
       render();
     })();
   </script>
